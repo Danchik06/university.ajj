@@ -1,0 +1,78 @@
+/* Жалпы дене стилі */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Контейнер */
+div {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Заголовок */
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+/* Форма */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+form input {
+  background-color: #003564;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+/* Батырма */
+button {
+  padding: 10px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Студенттер тізімі */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background-color: #f0f8ff;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  color: #353535;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+}
